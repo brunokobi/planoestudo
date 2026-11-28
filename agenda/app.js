@@ -376,8 +376,8 @@ var SITE = "https://planoestudo.brunokobi.tech";
 function ankiHTML(){
   var dl = BRAND ? '<a class="btn primary" href="ppcomp-2027.apkg" download>⬇ Baixar o baralho (ppcomp-2027.apkg)</a>'
                  : '<a class="btn primary" href="'+SITE+'/ppcomp-2027.apkg" target="_blank" rel="noopener">⬇ Baixar o baralho no site do plano</a>';
-  return '<div class="card"><h3>Baralho pronto: 337 cartões</h3>'+
-    '<div class="facts"><div class="fact"><b>66</b><span>palavras de Inglês (pesquisa, IA, conectores, falsos cognatos)</span></div><div class="fact"><b>49</b><span>palavras dos 7 artigos prováveis, com a frase do texto</span></div><div class="fact"><b>185</b><span>exercícios dos 31 temas, com resposta e explicação</span></div><div class="fact"><b>37</b><span>ganchos de memória</span></div></div>'+
+  return '<div class="card"><h3>Baralho pronto: 351 cartões</h3>'+
+    '<div class="facts"><div class="fact"><b>66</b><span>palavras de Inglês (pesquisa, IA, conectores, falsos cognatos)</span></div><div class="fact"><b>63</b><span>palavras dos 9 artigos prováveis, com a frase do texto</span></div><div class="fact"><b>185</b><span>exercícios dos 31 temas, com resposta e explicação</span></div><div class="fact"><b>37</b><span>ganchos de memória</span></div></div>'+
     '<div class="nav">'+dl+'</div></div>'+
     '<div class="grid2"><div class="card"><h3>1. Importar (uma vez)</h3><ol>'+
       '<li>Instale o Anki no computador: <a href="https://apps.ankiweb.net" target="_blank" rel="noopener">apps.ankiweb.net</a>.</li>'+
@@ -386,7 +386,7 @@ function ankiHTML(){
       '<li>Clique em <b>Sincronizar</b> de novo. O baralho aparece em <a href="https://ankiweb.net/decks" target="_blank" rel="noopener">ankiweb.net/decks</a> e no celular (AnkiDroid ou AnkiMobile).</li></ol>'+
       '<p class="small muted">O site do AnkiWeb não importa arquivos: a importação é pelo Anki do computador, ou direto pelo AnkiDroid no Android. Depois disso, tudo sincroniza.</p></div>'+
     '<div class="card"><h3>2. Configurar (Opções do baralho "PPComp 2027")</h3><ul>'+
-      '<li><b>Novos cartões por dia: 20</b>. Em 17 dias você vê os 337, e sobram 2 meses e meio de revisão.</li>'+
+      '<li><b>Novos cartões por dia: 20</b>. Em 18 dias você vê os 351, e sobram 2 meses de revisão.</li>'+
       '<li><b>Máximo de revisões por dia: 200</b>.</li>'+
       '<li><b>FSRS: ligado</b>, com <b>retenção desejada 0,90</b> (em Opções → Avançado).</li>'+
       '<li><b>Ordem dos novos: aleatória</b>, para misturar os temas como na prova.</li>'+

@@ -114,6 +114,24 @@ ART_WORDS = [
         ("to fuse", "fundir, combinar", "the system uses an LLM to fuse them into a single object description"),
         ("downstream", "nas etapas seguintes", "which could impact downstream applications"),
     ]),
+    ("AI text detectors", [
+        ("to pass off as", "fazer passar por", "flag LLM-generated writing that people try to pass off as human-written"),
+        ("plethora", "grande quantidade, excesso", "has led to a plethora of commercial AI-detection tools"),
+        ("unlabeled", "sem rótulo (sem a resposta certa marcada)", "to learn from new, unlabeled data"),
+        ("on the fly", "na hora, durante o uso", "by adjusting its inner workings on the fly"),
+        ("cat-and-mouse game", "jogo de gato e rato", "also creates a cat-and-mouse game between its developers and users"),
+        ("to thwart", "frustrar, impedir", "when it came to writing designed to thwart detection tools"),
+        ("infeasible", "inviável", "in a world where it is infeasible to tell the difference"),
+    ]),
+    ("Data centers and air quality", [
+        ("premature deaths", "mortes prematuras", "resulted in about 650 premature deaths across the United States"),
+        ("per capita", "por pessoa, por habitante", "the highest estimated rates of premature deaths per capita"),
+        ("particulate matter", "material particulado (poeira fina no ar)", "favor the formation of fine particulate matter"),
+        ("to propagate", "propagar-se, espalhar-se", "how the electricity demanded by data centers propagates through the nation's interconnected power grid"),
+        ("mismatch", "descompasso, desencontro", "One reason for this mismatch is the interconnected nature of the power grid"),
+        ("downwind", "na direção do vento", "many pollutants generated in these regions are transported to downwind states"),
+        ("siting", "escolha do local (de uma instalação)", "When people are thinking about data center siting and operations"),
+    ]),
 ]
 
 decks = {}

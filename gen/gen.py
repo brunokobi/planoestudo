@@ -152,7 +152,7 @@ WD = ["Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom"]
 DUR = {"livre": "livre", "prova": "prova", "leve": "30–45 min"}
 import prov_en
 QUIZ_IDX = {q[0] for q in prov_en.QUIZ}
-EXTRA_DONE = set()
+EXTRA_N = {}
 out = []
 for s in S:
     w = s["date"].weekday()
@@ -166,8 +166,9 @@ for s in S:
             ing = ("Inglês (1h): " if w >= 5 else "Inglês (20 min): ") + ing
         elif not ing:
             if w >= 5:
-                extra = [x for x in A if x[0] == wk][3:] if wk not in EXTRA_DONE else []
-                if extra: EXTRA_DONE.add(wk)
+                _ex = [x for x in A if x[0] == wk][3:]; _n = EXTRA_N.get(wk, 0)
+                extra = _ex[_n:_n + 1]
+                if extra: EXTRA_N[wk] = _n + 1
                 ing = (("Inglês (1h): ler o artigo extra da semana (" + extra[0][3] + ") em 15 min" +
                         (", fazer as 10 questões prováveis dele na aba Prováveis + questões" if A.index(extra[0]) in QUIZ_IDX else ", respondendo goal / finding / limitation / next step") +
                         " e reler os outros pelo seu resumo") if extra and wk >= 3 else

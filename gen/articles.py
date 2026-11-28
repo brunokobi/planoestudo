@@ -48,4 +48,11 @@ A = [
  # Varredura de 07/11/2026 (artigos novos, entram como extras da semana)
  (3,"Alta","05/11","Clearing up a robot’s fuzzy memory",B+"clearing-up-robot-fuzzy-memory-1105","Estudo de robôs com modelo de visão e linguagem; publicado na janela ideal"),
  (4,"Média","06/11","How to predict the behavior of molecules from scant data",B+"how-to-predict-molecule-behavior-with-scant-data-1106","Estudo de IA em química; vocabulário técnico"),
+ # Varredura de 28/11/2026
+ (5,"Máxima","18/11","Helping AI text detectors keep up with changing conditions",B+"helping-ai-text-detectors-keep-up-with-changing-conditions-1118","Estudo sobre detectores de texto de IA (professor e aluno); números fortes"),
+ (6,"Máxima","19/11","Study reveals data centers’ long-distance damage to air quality",B+"study-reveals-data-centers-long-distance-damage-air-quality-1119","Estudo sobre o impacto da IA na saúde, com números fortes"),
+ (7,"Alta","09/11","AI-assisted learning platform helps robots reason beyond literal commands",B+"ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109","Robôs e linguagem natural"),
+ (7,"Alta","19/11","AI helps researchers investigate how thousands of medical studies share code",B+"ai-helps-researchers-investigate-how-medical-studies-share-code-1119","IA aplicada à ciência médica"),
+ (9,"Alta","23/11","Many languages, one common neural code",B+"many-languages-one-common-neural-code-1123","Estudo de neurociência da linguagem"),
+ (10,"Alta","17/11","Putting a spotlight on AI, society, and humanity",B+"putting-spotlight-ai-society-humanity-1117","IA na educação"),
 ]
